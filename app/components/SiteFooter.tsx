@@ -1,3 +1,5 @@
+
+
 import Image from "next/image";
 import { whatsappUrl } from "../lib/site";
 
@@ -67,7 +69,7 @@ export function SiteFooter() {
 
       <div className="relative z-10 mx-auto flex max-w-[1230px] flex-col gap-2 border-t border-white/10 pt-[19px] text-[8px] leading-[1.6] tracking-[0.02em] text-[#958a8d] md:flex-row md:items-center md:justify-between">
         <span>
-          © {new Date().getFullYear()} Dra. Ana Caroline · CRBM 53936
+        © 2026 Dra. Ana Caroline · CRBM 53936
         </span>
         <span>Resultados variam de pessoa para pessoa.</span>
       </div>
