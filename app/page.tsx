@@ -16,9 +16,9 @@ export default function Home() {
       </div>
 {/* 
       <ValuesStrip /> */}
-      <TreatmentsSection />
-      <ResultsSection />
       <AboutSection />
+    
+      <ResultsSection />
       <ContactSection />
       <SiteFooter />
     </main>
