@@ -4,18 +4,18 @@ import Image from "next/image";
 import { whatsappUrl } from "../lib/site";
 
 const linkClass =
-  "text-[9px] leading-[1.7] text-[#bfb3b5] transition hover:text-[#ead7ba] md:text-[10px]";
+  "text-xs leading-[1.7] text-[#bfb3b5] transition hover:text-[#ead7ba] md:text-sm";
 const columnClass =
-  "flex flex-col items-start gap-[9px] md:gap-3";
-const headingClass = "mb-0.5 mt-1 text-[10px] font-semibold text-[#fffafa]";
+  "flex flex-col items-start  gap-[9px] md:gap-3";
+const headingClass = "mb-0.5 mt-1 text-sm font-semibold text-[#fffafa]";
 
 export function SiteFooter() {
   return (
-    <footer className="relative mx-2 mb-2 min-h-[390px] overflow-hidden rounded-3xl bg-linear-to-br from-[#261c20] to-brand-footer px-6 pb-6 pt-[38px] text-[#eee5e6] sm:mx-2 sm:px-8 md:px-[7.2vw] md:pb-[25px] md:pt-[59px]">
+    <footer className="relative mx-2 mb-2 min-h-[590px] overflow-hidden rounded-3xl bg-linear-to-br from-[#261c20] to-brand-footer px-6 pb-6 pt-[38px] text-[#eee5e6] sm:mx-2 sm:px-8 md:px-[7.2vw] md:pb-[25px] md:pt-[59px]">
       <div className="relative z-10 mx-auto grid max-w-[1230px] grid-cols-2 gap-x-[22px] gap-y-[30px] pb-[30px] lg:min-h-[205px] lg:grid-cols-[minmax(200px,1.45fr)_minmax(100px,0.8fr)_minmax(150px,0.95fr)_minmax(190px,1.15fr)] lg:gap-x-[clamp(30px,5vw,80px)] lg:pb-0">
         <div className="col-span-2 lg:col-span-1">
           <a
-            className="inline-flex h-[56px] w-[90px] overflow-hidden rounded-[3px] bg-brand-bg p-0.5 md:h-[61px] md:w-[98px]"
+            className="inline-flex h-[56px] w-[90px] overflow-hidden rounded-[3px]  p-0.5 md:h-[61px] md:w-[98px]"
             href="#inicio"
             aria-label="Dra. Ana Caroline — início"
           >
@@ -58,23 +58,23 @@ export function SiteFooter() {
 
         <div className={`${columnClass} col-span-2 lg:col-span-1`}>
           <h2 className={headingClass}>Atendimento presencial</h2>
-          <p className="m-0 text-[9px] leading-[1.7] text-[#bfb3b5] md:text-[10px]">
+          <p className="m-0 text-xs leading-[1.7] text-[#bfb3b5] md:text-sm">
             Suzano — SP
           </p>
-          <p className="m-0 text-[9px] leading-[1.7] text-[#bfb3b5] md:text-[10px]">
+          <p className="m-0 text-xs leading-[1.7] text-[#bfb3b5] md:text-sm">
             Endereço informado no agendamento.
           </p>
         </div>
       </div>
 
       <div className="relative z-10 mx-auto flex max-w-[1230px] flex-col gap-2 border-t border-white/10 pt-[19px] text-[8px] leading-[1.6] tracking-[0.02em] text-[#958a8d] md:flex-row md:items-center md:justify-between">
-        <span>
+        <span className="text-xs leading-[1.7] text-[#bfb3b5] md:text-sm">
         © 2026 Dra. Ana Caroline · CRBM 53936
         </span>
-        <span>Resultados variam de pessoa para pessoa.</span>
+      
       </div>
       <span
-        className="pointer-events-none absolute bottom-[-0.12em] left-1/2 -translate-x-1/2 whitespace-nowrap font-display text-[25vw] leading-[0.85] tracking-[-0.075em] text-white/[0.035] md:text-[clamp(95px,19.5vw,280px)]"
+        className="pointer-events-none absolute bottom-[-0.12em] left-1/2 -translate-x-1/2 whitespace-nowrap font-display text-5xl mb-10 leading-[0.85] tracking-[-0.075em] text-white/[0.035] md:text-[clamp(95px,19.5vw,280px)]"
         aria-hidden="true"
       >
         ANA CAROLINE

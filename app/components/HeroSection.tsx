@@ -7,7 +7,7 @@ const buttonClass =
 export function HeroSection() {
   return (
     <section
-      className="mx-auto grid max-w-[1800px] grid-cols-1 items-center gap-8 md:px-6 py-[42px] md:min-h-[640px] md:grid-cols-[minmax(0,0.92fr)_minmax(300px,1fr)] md:gap-[clamp(2rem,7vw,6.25rem)] md:px-[7.2vw] md:py-[54px] md:pb-[65px]"
+      className="mx-auto grid max-w-[1800px] grid-cols-1 items-center gap-8 md:px-6 py-[42px] mt-20 md:min-h-[640px] md:grid-cols-[minmax(0,0.92fr)_minmax(300px,1fr)] md:gap-[clamp(2rem,7vw,6.25rem)] md:px-[7.2vw] md:py-[54px] md:pb-[65px]"
       id="inicio"
     >
       <div className="pt-0 md:pt-[10px]">
