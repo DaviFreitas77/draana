@@ -1,5 +1,6 @@
 import { AboutSection } from "./components/AboutSection";
 import { ContactSection } from "./components/ContactSection";
+import { FaqSection } from "./components/FaqSection";
 import { Header } from "./components/header";
 import { HeroSection } from "./components/HeroSection";
 import { ResultsSection } from "./components/ResultsSection";
@@ -19,6 +20,7 @@ export default function Home() {
       <AboutSection />
     
       <ResultsSection />
+      <FaqSection />
       <ContactSection />
       <SiteFooter />
     </main>

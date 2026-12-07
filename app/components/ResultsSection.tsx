@@ -28,7 +28,7 @@ const fadeUpVariants = {
 export function ResultsSection() {
   return (
     <section className="bg-brand-bg py-[66px] md:py-[88px]" id="resultados">
-      <div className="mx-auto max-w-[1600px] px-6 md:px-[7.2vw]">
+      <div className="mx-auto max-w-[1600px]  md:px-6 px-4">
         <motion.div
           variants={headerVariants}
           initial="hidden"
@@ -47,7 +47,7 @@ export function ResultsSection() {
 
             <motion.h2
               variants={fadeUpVariants}
-              className="max-w-[620px] font-display text-[clamp(38px,7.5vw,62px)] leading-[1.05] tracking-[-0.045em] text-brand-ink"
+              className="max-w-[620px] font-display text-3xl md:text-6xl leading-[1.05] tracking-[-0.045em] text-brand-ink"
             >
               Resultados construídos{" "}
               <br className="hidden sm:block" />

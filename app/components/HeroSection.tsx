@@ -179,7 +179,7 @@ export function HeroSection() {
           <span className="flex pl-1">
             <Image
               className="-ml-2.5 aspect-[3/4] w-22 shrink-0 rounded-xl border-2 border-brand-bg object-cover md:w-28"
-              src="/results/profile-before.png"
+              src="/results/dps3.png"
               alt=""
               width={1920}
               height={1080}
