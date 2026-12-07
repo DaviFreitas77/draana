@@ -117,10 +117,8 @@ export function HeroSection() {
                   strokeWidth="2.2"
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                >text-[10px] 
-text-[10px] 
-text-[10px] 
-text-[10px] 
+                >
+                  text-[10px] text-[10px] text-[10px] text-[10px]
                   <path d="M5 12h14" />
                   <path d="m12 5 7 7-7 7" />
                 </svg>
@@ -129,17 +127,13 @@ text-[10px]
           </a>
         </div>
 
-        <div className="mt-[27px] flex items-center gap-3">
-          <span className="text-[25px] text-brand-gold" aria-hidden="true">
-            ✳
-          </span>
+        <div className="mt-[32px] flex items-center gap-3">
+        
           <p className="m-0 flex flex-col gap-[5px]">
-            <strong className="font-display text-[15px] font-normal">
-              Dra. Ana Caroline
+            <strong className="font-display text-sm max-w-52 font-semibold">
+              Conheça histórias reais e resultados alcançados.
             </strong>
-            <span className="text-[8px] tracking-[0.07em] text-brand-muted">
-              CRBM 53936 · Estética A vançada
-            </span>
+            
           </p>
         </div>
         <a className="mt-6 flex w-fit items-center gap-2" href="#resultados">
@@ -166,7 +160,7 @@ text-[10px]
               height={1080}
             />
           </span>
-          <span className="flex flex-col gap-[5px]">
+          <span className="flex flex-col gap-[5px] justify-center items-center">
             <strong className="font-display text-sm font-normal">
               Antes e depois
             </strong>
@@ -174,9 +168,7 @@ text-[10px]
               Veja os resultados
             </small>
           </span>
-          <span className="ml-2 inline-flex h-[31px] w-[31px] items-center justify-center rounded-full border border-[#e8dfe0] text-sm text-brand-wine transition hover:bg-brand-wine hover:text-white">
-            →
-          </span>
+         
         </a>
       </div>
 
@@ -278,7 +270,7 @@ text-[10px]
         </div>
 
         <a
-          className="motion-safe:animate-float-slow absolute bottom-[13%] right-[-6px] z-10 flex items-center gap-3 rounded-xl bg-brand-bg/95 px-3 py-3 shadow-[0_12px_35px_rgba(54,34,40,0.15)] backdrop-blur-sm md:bottom-[14%] md:right-[-13px] md:px-4"
+          className="motion-safe:animate-float-slow absolute bottom-[13%] right-[-6px] z-10  items-center gap-3 rounded-xl bg-brand-bg/95 px-3 py-3 shadow-[0_12px_35px_rgba(54,34,40,0.15)] backdrop-blur-sm md:bottom-[14%] md:right-[-13px] md:px-4 hidden md:flex" 
           href={whatsappUrl}
           target="_blank"
           rel="noreferrer"
@@ -286,7 +278,7 @@ text-[10px]
           <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-rose text-brand-wine">
             ↗
           </span>
-          <span className="flex flex-col gap-1">
+          <span className="flex flex-col gap-1 ">
             <strong className="font-display text-[14px] font-normal text-brand-ink">
               Agende sua avaliação
             </strong>
