@@ -90,7 +90,7 @@ export function AboutSection() {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, amount: 0.25 }}
-          className="w-full max-w-[680px] md:ml-16 lg:flex-1"
+          className="w-full max-w-xl lg:max-w-[680px] lg:flex-1"
         >
           <motion.div variants={fadeUpVariants}>
             <SectionEyebrow tone="light">Prazer, sou a Ana</SectionEyebrow>
@@ -98,7 +98,7 @@ export function AboutSection() {
 
           <motion.h2
             variants={fadeUpVariants}
-            className="mt-2 font-display text-3xl leading-[1.12] tracking-[-0.04em] sm:text-[42px] md:text-[clamp(42px,5vw,62px)] md:leading-[1.1]"
+            className="section-heading mt-2"
           >
             Técnica e delicadeza,
             <br />

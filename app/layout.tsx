@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SiteLoader } from "./components/SiteLoader";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -10,7 +11,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="pt-BR" className="scroll-smooth">
-      <body className=" font-sans text-brand-ink">{children}</body>
+      <body className="font-sans text-brand-ink">
+        <SiteLoader />
+        {children}
+      </body>
     </html>
   );
 }

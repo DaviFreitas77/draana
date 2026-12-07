@@ -28,3 +28,43 @@
     }
   }
 }
+
+.section-heading {
+  font-family: var(--font-display);
+  font-size: 32px;
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+}
+
+.section-action {
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.section-action svg {
+  width: 16px;
+  height: 16px;
+}
+
+@media (min-width: 768px) {
+  .section-heading {
+    font-size: 42px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1279px) {
+  .section-action {
+    font-size: 16px;
+  }
+
+  .section-action svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .section-heading {
+    font-size: 56px;
+  }
+}

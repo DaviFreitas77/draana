@@ -80,7 +80,7 @@ export function FaqSection() {
           <div className="hidden md:block">
             <SectionEyebrow>Estamos aqui para ajudar</SectionEyebrow>
           </div>
-          <h2 className="font-display text-[31px] leading-[1.08] tracking-[-0.045em] md:text-[clamp(42px,6vw,62px)] md:leading-[1.06]">
+          <h2 className="section-heading">
             <span className="md:hidden">Dúvidas frequentes</span>
             <span className="hidden md:inline">
               Dúvidas
@@ -100,7 +100,7 @@ export function FaqSection() {
               Me chama no WhatsApp.
             </span>
             <a
-              className="group relative mt-5 flex h-[50px] items-center justify-between overflow-hidden rounded-full bg-brand-wine pl-6 pr-1 text-[13px] font-semibold text-white no-underline shadow-[0_4px_14px_rgba(91,48,61,0.16)] transition-all duration-500 ease-out hover:-translate-y-0.5 hover:shadow-[0_10px_25px_rgba(91,48,61,0.25)] active:translate-y-0 active:scale-[0.98]"
+              className="section-action group relative mt-5 flex h-14 items-center justify-between overflow-hidden rounded-full bg-brand-wine pl-6 pr-1 font-semibold text-white no-underline shadow-[0_4px_14px_rgba(91,48,61,0.16)] transition-all duration-500 ease-out hover:-translate-y-0.5 hover:shadow-[0_10px_25px_rgba(91,48,61,0.25)] active:translate-y-0 active:scale-[0.98]"
               href={whatsappUrl}
               target="_blank"
               rel="noreferrer"
@@ -127,7 +127,7 @@ export function FaqSection() {
             </a>
           </div>
             <a
-            className="group relative hidden w-full items-center justify-between overflow-hidden rounded-full border-0 bg-brand-wine py-2 pl-2 pr-2 text-sm font-medium text-white no-underline outline-none shadow-[0_4px_14px_rgba(91,48,61,0.16)] transition-all duration-500 ease-out hover:-translate-y-0.5 hover:shadow-[0_10px_25px_rgba(91,48,61,0.25)] active:translate-y-0 active:scale-[0.98] md:inline-flex md:w-auto md:justify-start md:gap-4 md:pl-6"
+            className="section-action group relative hidden w-full items-center justify-between overflow-hidden rounded-full border-0 bg-brand-wine py-2 pl-2 pr-2 font-medium text-white no-underline outline-none shadow-[0_4px_14px_rgba(91,48,61,0.16)] transition-all duration-500 ease-out hover:-translate-y-0.5 hover:shadow-[0_10px_25px_rgba(91,48,61,0.25)] active:translate-y-0 active:scale-[0.98] md:inline-flex md:w-auto md:justify-start md:gap-4 md:pl-6"
             href={whatsappUrl}
             target="_blank"
             rel="noreferrer"
@@ -138,7 +138,7 @@ export function FaqSection() {
               Falar no WhatsApp
             </span>
 
-            <span className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full">
+            <span className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full md:h-12 md:w-12 xl:h-10 xl:w-10">
               <span className="absolute inset-0 rounded-full bg-[#e8d2a4] transition-transform duration-1000 ease-in-out group-hover:scale-[28]" />
 
               <span className="relative z-10 flex h-5 w-5 items-center justify-center overflow-hidden text-brand-wine">

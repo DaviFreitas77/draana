@@ -47,7 +47,7 @@ export function ResultsSection() {
 
             <motion.h2
               variants={fadeUpVariants}
-              className="max-w-[620px] font-display text-3xl md:text-6xl leading-[1.05] tracking-[-0.045em] text-brand-ink"
+              className="section-heading max-w-[620px] text-brand-ink"
             >
               Resultados construídos{" "}
               <br className="hidden sm:block" />

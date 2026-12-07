@@ -54,7 +54,7 @@ export function ContactSection() {
       </motion.div>
       <motion.h2
         variants={fadeUpVariants}
-        className="font-display text-[clamp(42px,11vw,54px)] leading-[1.06] tracking-[-0.045em] md:text-[clamp(44px,5.2vw,68px)]"
+        className="section-heading"
       >
         Vamos cuidar de você
         <br />
@@ -67,48 +67,98 @@ export function ContactSection() {
         Agende uma avaliação e descubra, em uma conversa, o cuidado ideal para o
         seu momento.
       </motion.p>
-      <motion.a
+      <motion.div
         variants={fadeUpVariants}
-        className="inline-flex min-h-12 items-center justify-center bg-brand-wine px-[17px] text-[9px] font-semibold tracking-[0.08em] text-white transition duration-200 hover:-translate-y-0.5 hover:bg-[#623843]"
-        href={whatsappUrl}
-        target="_blank"
-        rel="noreferrer"
+        className="mt-2 flex w-full flex-col items-center gap-3 sm:w-auto sm:flex-row"
       >
-        Agendar pelo WhatsApp
-        <svg
-          className="ml-2 h-3.5 w-3.5 text-[#e8d2a4]"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.8"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          aria-hidden="true"
-        >
-          <path d="M7 17 17 7M7 7h10v10" />
-        </svg>
-      </motion.a>
-      <motion.a
-        variants={fadeUpVariants}
-        className="mt-[18px] inline-flex items-center text-[9px] text-[#76676a] transition hover:text-brand-gold"
-        href="https://www.instagram.com/draana.caroline/"
-        target="_blank"
-        rel="noreferrer"
-      >
-        Acompanhe no Instagram
-        <svg
-          className="ml-2 h-3.5 w-3.5 text-brand-gold"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="1.8"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          aria-hidden="true"
-        >
-          <path d="M7 17 17 7M7 7h10v10" />
-        </svg>
-      </motion.a>
+        <a
+            className="section-action group relative flex w-full items-center justify-between overflow-hidden rounded-full border-0 bg-brand-wine py-2 pl-2 pr-2 font-medium text-white no-underline outline-none shadow-[0_4px_14px_rgba(91,48,61,0.16)] transition-all duration-500 ease-out hover:-translate-y-0.5 hover:shadow-[0_10px_25px_rgba(91,48,61,0.25)] active:translate-y-0 active:scale-[0.98] sm:inline-flex sm:w-auto sm:justify-start sm:gap-4 sm:pl-6"
+            href={whatsappUrl}
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span className="h-10 w-10 shrink-0 sm:hidden" aria-hidden="true" />
+
+            <span className="relative z-10 text-center font-semibold transition-colors duration-700 ease-in-out group-hover:text-brand-wine">
+              Agendar agora
+            </span>
+
+            <span className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full md:h-12 md:w-12 xl:h-10 xl:w-10">
+              <span className="absolute inset-0 rounded-full bg-[#e8d2a4] transition-transform duration-1000 ease-in-out group-hover:scale-[28]" />
+
+              <span className="relative z-10 flex h-5 w-5 items-center justify-center overflow-hidden text-brand-wine">
+                <svg
+                  className="h-4 w-4 transition-all duration-500 ease-in-out group-hover:translate-x-5 group-hover:opacity-0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+
+                <svg
+                  className="absolute h-4 w-4 -translate-x-5 opacity-0 transition-all duration-500 ease-in-out group-hover:translate-x-0 group-hover:opacity-100"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </span>
+            </span>
+        </a>
+
+        <a
+            className="section-action group flex w-full items-center justify-between rounded-full border-0 bg-white/90 py-2 pl-2 pr-2 font-medium text-brand-ink no-underline outline-none shadow-[0_4px_14px_rgba(91,48,61,0.06)] backdrop-blur-sm transition-all duration-500 ease-out hover:-translate-y-0.5 hover:bg-white hover:shadow-[0_8px_20px_rgba(91,48,61,0.10)] active:translate-y-0 active:scale-[0.98] sm:inline-flex sm:w-auto sm:justify-start sm:gap-4 sm:pl-6"
+            href="https://www.instagram.com/draana.caroline/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span className="h-10 w-10 shrink-0 sm:hidden" aria-hidden="true" />
+
+            <span className="text-center font-semibold">
+              Acompanhe no Instagram
+            </span>
+
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#f5eff0] text-brand-wine transition-all duration-500 ease-out group-hover:bg-brand-wine group-hover:text-white md:h-12 md:w-12 xl:h-10 xl:w-10">
+              <span className="relative flex h-5 w-5 items-center justify-center overflow-hidden">
+                <svg
+                  className="h-4 w-4 transition-all duration-500 ease-in-out group-hover:translate-x-5 group-hover:opacity-0"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+
+                <svg
+                  className="absolute h-4 w-4 -translate-x-5 opacity-0 transition-all duration-500 ease-in-out group-hover:translate-x-0 group-hover:opacity-100"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" />
+                </svg>
+              </span>
+            </span>
+        </a>
+      </motion.div>
     </motion.section>
   );
 }

@@ -29,7 +29,7 @@ const fadeUpVariants = {
 export function HeroSection() {
   return (
     <section
-      className="mx-auto mt-20 grid max-w-[1800px] grid-cols-1 items-center gap-8 px-4 py-[42px] md:min-h-[640px] md:grid-cols-[minmax(0,0.92fr)_minmax(300px,1fr)] md:gap-[clamp(2rem,7vw,6.25rem)] md:px-[7.2vw] md:py-[54px] md:pb-[65px]"
+      className="mx-auto mt-20 grid max-w-[1800px] grid-cols-1 items-center gap-8 px-4 py-[42px] lg:min-h-[640px] lg:grid-cols-[minmax(0,0.92fr)_minmax(300px,1fr)] lg:gap-[clamp(2rem,7vw,6.25rem)] lg:px-[7.2vw] lg:py-[54px] lg:pb-[65px]"
       id="inicio"
     >
       {/* Coluna da Esquerda: Entrada em cascata */}
@@ -50,7 +50,7 @@ export function HeroSection() {
 
     <motion.h1
           variants={fadeUpVariants}
-          className=" tracking-[-0.045em]  text-5xl md:text-7xl"
+          className="tracking-[-0.045em] text-5xl md:text-[clamp(56px,5.6vw,72px)]"
         >
           Estética avançada para resultados{" "}
           <em className="font-normal text-brand-wine">naturais.</em>
@@ -67,11 +67,11 @@ export function HeroSection() {
 
         <motion.div
           variants={fadeUpVariants}
-          className="flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row sm:flex-wrap sm:gap-4 md:justify-start"
+          className="flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row sm:flex-wrap sm:gap-4 md:justify-start lg:w-full lg:max-w-[360px] lg:flex-col lg:flex-nowrap lg:items-start xl:w-auto xl:flex-row xl:flex-wrap xl:items-center"
         >
           {/* Botão Principal */}
           <a
-            className="group relative flex w-full items-center justify-between overflow-hidden rounded-full border-0 bg-brand-wine py-2 pl-2 pr-2 text-sm font-medium text-white no-underline outline-none shadow-[0_4px_14px_rgba(91,48,61,0.16)] transition-all duration-500 ease-out hover:-translate-y-0.5 hover:shadow-[0_10px_25px_rgba(91,48,61,0.25)] active:translate-y-0 active:scale-[0.98] sm:inline-flex sm:w-auto sm:justify-start sm:gap-4 sm:pl-6"
+            className="section-action group relative flex w-full items-center justify-between overflow-hidden rounded-full border-0 bg-brand-wine py-2 pl-2 pr-2 font-medium text-white no-underline outline-none shadow-[0_4px_14px_rgba(91,48,61,0.16)] transition-all duration-500 ease-out hover:-translate-y-0.5 hover:shadow-[0_10px_25px_rgba(91,48,61,0.25)] active:translate-y-0 active:scale-[0.98] sm:inline-flex sm:w-auto sm:justify-start sm:gap-4 sm:pl-6 md:gap-5 md:pl-7 md:pr-3 lg:w-full xl:w-auto xl:gap-4 xl:pl-6 xl:pr-2"
             href={whatsappUrl}
             target="_blank"
             rel="noreferrer"
@@ -82,12 +82,12 @@ export function HeroSection() {
               Começar agora
             </span>
 
-            <span className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full">
+            <span className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full md:h-12 md:w-12 xl:h-10 xl:w-10">
               <span className="absolute inset-0 rounded-full bg-[#e8d2a4] transition-transform duration-1000 ease-in-out group-hover:scale-[28]" />
 
-              <span className="relative z-10 flex h-5 w-5 items-center justify-center overflow-hidden text-brand-wine">
+              <span className="relative z-10 flex h-5 w-5 items-center justify-center overflow-hidden text-brand-wine md:h-6 md:w-6 xl:h-5 xl:w-5">
                 <svg
-                  className="h-4 w-4 transition-all duration-500 ease-in-out group-hover:translate-x-5 group-hover:opacity-0"
+                  className="h-4 w-4 transition-all duration-500 ease-in-out group-hover:translate-x-5 group-hover:opacity-0 md:h-5 md:w-5 xl:h-4 xl:w-4"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -100,7 +100,7 @@ export function HeroSection() {
                 </svg>
 
                 <svg
-                  className="absolute h-4 w-4 -translate-x-5 opacity-0 transition-all duration-500 ease-in-out group-hover:translate-x-0 group-hover:opacity-100"
+                  className="absolute h-4 w-4 -translate-x-5 opacity-0 transition-all duration-500 ease-in-out group-hover:translate-x-0 group-hover:opacity-100 md:h-5 md:w-5 xl:h-4 xl:w-4"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -117,7 +117,7 @@ export function HeroSection() {
 
           {/* Botão Secundário */}
           <a
-            className="group flex w-full items-center justify-between rounded-full border-0 bg-white/90 py-2 pl-2 pr-2 text-sm font-medium text-brand-ink no-underline outline-none shadow-[0_4px_14px_rgba(91,48,61,0.06)] backdrop-blur-sm transition-all duration-500 ease-out hover:-translate-y-0.5 hover:bg-white hover:shadow-[0_8px_20px_rgba(91,48,61,0.10)] active:translate-y-0 active:scale-[0.98] sm:inline-flex sm:w-auto sm:justify-start sm:gap-4 sm:pl-6"
+            className="section-action group flex w-full items-center justify-between rounded-full border-0 bg-white/90 py-2 pl-2 pr-2 font-medium text-brand-ink no-underline outline-none shadow-[0_4px_14px_rgba(91,48,61,0.06)] backdrop-blur-sm transition-all duration-500 ease-out hover:-translate-y-0.5 hover:bg-white hover:shadow-[0_8px_20px_rgba(91,48,61,0.10)] active:translate-y-0 active:scale-[0.98] sm:inline-flex sm:w-auto sm:justify-start sm:gap-4 sm:pl-6 md:gap-5 md:pl-7 md:pr-3 lg:w-full xl:w-auto xl:gap-4 xl:pl-6 xl:pr-2"
             href="#resultados"
           >
             <span className="h-10 w-10 shrink-0 sm:hidden" aria-hidden="true" />
@@ -126,10 +126,10 @@ export function HeroSection() {
               Conheça os resultados
             </span>
 
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#f5eff0] text-brand-wine transition-all duration-500 ease-out group-hover:bg-brand-wine group-hover:text-white">
-              <span className="relative flex h-5 w-5 items-center justify-center overflow-hidden">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#f5eff0] text-brand-wine transition-all duration-500 ease-out group-hover:bg-brand-wine group-hover:text-white md:h-12 md:w-12 xl:h-10 xl:w-10">
+              <span className="relative flex h-5 w-5 items-center justify-center overflow-hidden md:h-6 md:w-6 xl:h-5 xl:w-5">
                 <svg
-                  className="h-4 w-4 transition-all duration-500 ease-in-out group-hover:translate-x-5 group-hover:opacity-0"
+                  className="h-4 w-4 transition-all duration-500 ease-in-out group-hover:translate-x-5 group-hover:opacity-0 md:h-5 md:w-5 xl:h-4 xl:w-4"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -142,7 +142,7 @@ export function HeroSection() {
                 </svg>
 
                 <svg
-                  className="absolute h-4 w-4 -translate-x-5 opacity-0 transition-all duration-500 ease-in-out group-hover:translate-x-0 group-hover:opacity-100"
+                  className="absolute h-4 w-4 -translate-x-5 opacity-0 transition-all duration-500 ease-in-out group-hover:translate-x-0 group-hover:opacity-100 md:h-5 md:w-5 xl:h-4 xl:w-4"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -160,7 +160,7 @@ export function HeroSection() {
 
         <motion.div
           variants={fadeUpVariants}
-          className="mt-[32px] flex items-center gap-3"
+          className="mt-[32px] md:flex items-center gap-3 hidden "
         >
           <p className="m-0 flex flex-col gap-[5px]">
             <strong className="font-display max-w-52 text-sm font-semibold">
@@ -173,26 +173,26 @@ export function HeroSection() {
           variants={fadeUpVariants}
           whileHover={{ x: 4 }}
           transition={{ duration: 0.3, ease: easeLuxury }}
-          className="mt-6 flex w-fit items-center gap-2"
+          className=" hidden mt-6 md:flex w-fit items-center gap-2"
           href="#resultados"
         >
           <span className="flex pl-1">
             <Image
-              className="-ml-2.5 aspect-[3/4] w-22 shrink-0 rounded-xl border-2 border-brand-bg object-cover md:w-28"
+              className="-ml-2.5 aspect-[3/4] w-22 shrink-0 rounded-xl border-2 border-brand-bg object-cover md:w-28 lg:w-[88px] xl:w-28"
               src="/results/dps3.png"
               alt=""
               width={1920}
               height={1080}
             />
             <Image
-              className="-ml-2.5 aspect-[3/4] w-22 shrink-0 rounded-xl border-2 border-brand-bg object-cover md:w-28"
+              className="-ml-2.5 aspect-[3/4] w-22 shrink-0 rounded-xl border-2 border-brand-bg object-cover md:w-28 lg:w-[88px] xl:w-28"
               src="/results/dps1.jpeg"
               alt=""
               width={1920}
               height={1080}
             />
             <Image
-              className="-ml-2.5 aspect-[3/4] w-22 shrink-0 rounded-xl border-2 border-brand-bg object-cover md:w-28"
+              className="-ml-2.5 aspect-[3/4] w-22 shrink-0 rounded-xl border-2 border-brand-bg object-cover md:w-28 lg:w-[88px] xl:w-28"
               src="/results/dps2.png"
               alt=""
               width={1920}
@@ -200,10 +200,10 @@ export function HeroSection() {
             />
           </span>
           <span className="flex flex-col items-center justify-center gap-[5px]">
-            <strong className="font-display text-sm font-normal">
+            <strong className="font-display text-sm font-normal md:text-base lg:text-[15px] xl:text-sm">
               Antes e depois
             </strong>
-            <small className="text-[8px] tracking-[0.06em] text-brand-muted">
+            <small className="text-[8px] tracking-[0.06em] text-brand-muted md:text-[10px] lg:text-[9px] xl:text-[8px]">
               Veja os resultados
             </small>
           </span>

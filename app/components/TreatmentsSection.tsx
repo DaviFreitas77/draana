@@ -10,7 +10,7 @@ export function TreatmentsSection() {
       <div className="mb-[25px] flex flex-col justify-between gap-[15px] md:mb-10 md:flex-row md:items-end">
         <div>
           <SectionEyebrow>Cuidado pensado para você</SectionEyebrow>
-          <h2 className="font-display text-5xl leading-[1.06] tracking-[-0.045em] md:text-[clamp(42px,5vw,63px)]">
+          <h2 className="section-heading">
             Realce o que já
             <br />
             <em className="font-normal text-brand-wine">é seu.</em>

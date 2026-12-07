@@ -90,7 +90,7 @@ export function Header() {
         </nav>
 
         <a
-          className="group relative inline-flex items-center gap-4 overflow-hidden rounded-full border-0 bg-brand-wine py-1 pl-6 pr-2 text-sm font-medium text-white no-underline outline-none shadow-[0_4px_14px_rgba(91,48,61,0.16)] transition-all duration-500 ease-out hover:-translate-y-0.5 hover:shadow-[0_10px_25px_rgba(91,48,61,0.25)] active:translate-y-0 active:scale-[0.98]"
+          className="section-action group relative inline-flex items-center gap-4 overflow-hidden rounded-full border-0 bg-brand-wine py-2 pl-6 pr-2 font-medium text-white no-underline outline-none shadow-[0_4px_14px_rgba(91,48,61,0.16)] transition-all duration-500 ease-out hover:-translate-y-0.5 hover:shadow-[0_10px_25px_rgba(91,48,61,0.25)] active:translate-y-0 active:scale-[0.98]"
           href={whatsappUrl}
           target="_blank"
           rel="noreferrer"
@@ -103,7 +103,7 @@ export function Header() {
           </span>
 
           {/* Container do ícone */}
-          <span className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full">
+          <span className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full md:h-12 md:w-12 xl:h-10 xl:w-10">
             {/* Círculo dourado que consome o botão */}
             <span className="absolute inset-0 rounded-full bg-[#e8d2a4] transition-transform duration-1000 ease-in-out group-hover:scale-[16]" />
 
